@@ -1,0 +1,10 @@
+paddlepaddle
+paddleocr
+pymupdf
+camelot-py[cv]
+pandas
+requests
+beautifulsoup4
+opencc-python-reimplemented
+lxml
+opencv-python
